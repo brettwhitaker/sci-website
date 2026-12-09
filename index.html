@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Strategic Creative Initiatives | Content Writing &amp; Social Media | Brett Whitaker</title>
-<meta name="description" content="Content writing, content strategy and social media for small and growing businesses. Brett Whitaker helps businesses clarify their message, strengthen their story and grow their impact.">
+<title>Strategic Creative Initiatives | Content, Social Media &amp; Creative Strategy | Brett Whitaker</title>
+<meta name="description" content="Brett Whitaker helps businesses turn what they know into clear content, a stronger brand and a creative plan that supports their goals: content writing and strategy, social media, websites and AI-assisted creative workflows.">
 <link rel="canonical" href="https://strategiccreativeinitiatives.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Strategic Creative Initiatives: Clarify Your Message. Strengthen Your Story. Grow Your Impact.">
-<meta property="og:description" content="Content writing, content strategy and social media for small and growing businesses.">
+<meta property="og:description" content="Content writing and strategy, social media, websites and creative consulting for small and growing businesses.">
 <meta property="og:url" content="https://strategiccreativeinitiatives.com/">
 <meta property="og:image" content="https://strategiccreativeinitiatives.com/assets/brett-square.jpg">
 <link rel="icon" type="image/png" href="assets/sci-mark.png">
@@ -142,6 +142,53 @@
 
   footer { padding: 34px 0 44px; color: var(--ink-soft); font-size: .9rem; border-top: 1px solid var(--line); }
   footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+  /* Service areas */
+  .areas { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 36px; }
+  @media (max-width: 760px) { .areas { grid-template-columns: 1fr; } }
+  .area { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; border-top: 4px solid var(--blue); }
+  .area h3 { font-size: 1.3rem; font-weight: 700; }
+  .area p { color: var(--ink-soft); }
+  .area .for { margin: 14px 0 0; font-size: .92rem; font-weight: 600; color: var(--accent); }
+
+  /* Featured packages */
+  .pkgs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 34px; }
+  @media (max-width: 960px) { .pkgs { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 620px) { .pkgs { grid-template-columns: 1fr; } }
+  .pkg { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; }
+  .pkg.featured { grid-column: span 2; border: 2px solid var(--navy); }
+  @media (max-width: 620px) { .pkg.featured { grid-column: auto; } }
+  .pkg .for { font-size: .76rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .pkg h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: .3em; }
+  .pkg .cost { font-family: Montserrat, Inter, sans-serif; font-weight: 700; font-size: 1.6rem; color: var(--navy-deep); line-height: 1.2; }
+  .pkg .cost small { font-family: Inter, sans-serif; font-size: .85rem; font-weight: 500; color: var(--ink-soft); margin-left: 4px; }
+  .pkg p { color: var(--ink-soft); margin: 12px 0 0; font-size: .97rem; }
+  .pkg ul { margin: 14px 0 0; padding-left: 1.2em; color: var(--ink-soft); font-size: .97rem; }
+  .pkg.featured ul { columns: 2; column-gap: 28px; }
+  @media (max-width: 760px) { .pkg.featured ul { columns: 1; } }
+
+  /* A la carte menu */
+  .menu { margin-top: 48px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+  .menu ul { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  @media (max-width: 760px) { .menu ul { grid-template-columns: 1fr; } }
+  .menu li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px dashed var(--line); }
+  .menu .price { white-space: nowrap; font-weight: 600; color: var(--navy); }
+
+  /* Credentials */
+  .creds { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; padding: 0; list-style: none; }
+  .creds li { border: 1px solid #2a2f38; background: #15181e; color: #e9eef5; border-radius: 999px; padding: 7px 14px; font-size: .9rem; }
+
+  /* Work groups */
+  .work-group { margin-top: 44px; }
+  .work-group > h3 { font-size: 1.3rem; font-weight: 700; }
+  .work-group > p { color: var(--ink-soft); max-width: 46em; }
+  .work-grid.three { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 960px) { .work-grid.three { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 620px) { .work-grid.three { grid-template-columns: 1fr; } }
+  .hero-stat { margin-top: 26px; padding-left: 14px; border-left: 3px solid var(--blue); color: var(--ink-soft); font-size: .98rem; max-width: 34em; }
+  .hero-stat strong { font-family: Montserrat, Inter, sans-serif; font-size: 1.15rem; color: var(--navy-deep); }
+  .stat { display: flex; align-items: center; gap: 20px; margin: 22px 0 6px; flex-wrap: wrap; }
+  .stat .num { font-family: Montserrat, Inter, sans-serif; font-weight: 700; font-size: clamp(2.4rem, 5vw, 3.2rem); line-height: 1; color: var(--blue-text); }
 </style>
 </head>
 <body>
@@ -151,6 +198,7 @@
     <a class="brand" href="#top"><img src="assets/sci-logo.png" width="557" height="155" alt="Strategic Creative Initiatives"></a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
+      <a href="#packages">Packages</a>
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a class="nav-cta" href="#contact">Let's talk</a>
@@ -163,13 +211,15 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow">Content writing · Content strategy · Social media</div>
-        <h1>Clarify your message. Strengthen your story. Grow your impact.</h1>
-        <p class="lead">I'm Brett Whitaker, a content writer and strategist. I help small and growing businesses say exactly what they mean, on their website, in their customers' inboxes and across social media, so the right people understand why they matter.</p>
+        <div class="eyebrow">Strategy · Communication · Creativity</div>
+        <h1>Good ideas deserve great communication.</h1>
+        <p class="lead">You know your business better than anyone. Finding the right words, keeping up with content and reaching the right people is the hard part, and it takes time you don't have.</p>
+        <p class="lead">That's where I come in. I'm Brett Whitaker, and I help businesses turn what they know into clear content, a stronger brand and a plan that supports their goals. No big agency, no handoffs. You work with me directly.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#contact">Start a conversation</a>
-          <a class="btn btn-ghost" href="#work">See my writing</a>
+          <a class="btn btn-primary" href="#contact">Let's talk about what you're building</a>
+          <a class="btn btn-ghost" href="#packages">See packages</a>
         </div>
+        <p class="hero-stat"><strong>35,000+</strong> followers across my own gaming and sports content. I use the same strategies for my clients that I use to grow my own audiences.</p>
       </div>
       <div class="portrait">
         <img src="assets/brett-whitaker.jpg" width="640" height="783" alt="Brett Whitaker, founder of Strategic Creative Initiatives">
@@ -179,63 +229,189 @@
 
   <section class="services" id="services">
     <div class="wrap">
-      <div class="eyebrow">Services</div>
-      <h2>Writing and social media that sound like you, only clearer.</h2>
-      <p class="muted">Writing, social media and simple websites, together or on their own. Good social media and good websites both start with good writing.</p>
+      <div class="eyebrow">How I can help</div>
+      <h2>Creative support for whatever you're building next.</h2>
+      <p class="muted">Every business is at a different stage. You might be getting online for the first time, trying to reach new customers or looking for a faster way to create content. I start by understanding what you're working toward, then help with the messaging, content and strategy to get there, as a single project or an ongoing partnership.</p>
 
-      <div class="svc-grid">
-        <div class="svc">
+      <div class="areas">
+        <div class="area">
           <h3>Content writing &amp; strategy</h3>
-          <p class="muted">Words that explain what you do, build trust and help customers find you.</p>
-          <ul>
-            <li><span>Blog articles (800–1,200 words)</span><span class="price">from $175</span></li>
-            <li><span>Long-form guides and articles</span><span class="price">from $300</span></li>
-            <li><span>Website page copy</span><span class="price">from $150 / page</span></li>
-            <li><span>Website copy package (5 core pages)</span><span class="price">from $750</span></li>
-            <li><span>Email newsletters</span><span class="price">from $150 / issue</span></li>
-            <li><span>LinkedIn &amp; thought-leadership ghostwriting (8 posts)</span><span class="price">from $400 / month</span></li>
-            <li><span>Case studies and client stories</span><span class="price">from $250</span></li>
-            <li><span>Content strategy + 90-day content calendar</span><span class="price">from $750</span></li>
-            <li><span>Monthly content retainer (2 blogs, 1 newsletter, 8 LinkedIn posts)</span><span class="price">from $950 / 4 weeks</span></li>
-          </ul>
+          <p>You have knowledge and experience worth sharing. I turn it into content that teaches your audience, builds credibility and gives customers a reason to reach out. That means research, SEO and storytelling, written for the way people actually read: website copy, blogs, newsletters and LinkedIn.</p>
+          <p class="for">For businesses with a lot to say and no time to write it.</p>
         </div>
-        <div class="svc">
-          <h3>Social media</h3>
-          <p class="muted">Consistent, on-brand posting that keeps your business visible and your story clear.</p>
-          <ul>
-            <li><span>Social Media Foundational Build: set up or optimize up to three platforms</span><span class="price">$999</span></li>
-            <li><span>Ongoing social media management</span><span class="price">from $750 / 4 weeks</span></li>
-          </ul>
-          <p class="muted" style="margin-top:18px">Pair ongoing social media with a content retainer and your blog, newsletter and social channels all tell the same story.</p>
+        <div class="area">
+          <h3>Social media &amp; brand development</h3>
+          <p>Posting often isn't the same as building a presence. It starts with knowing who you're trying to reach and what they care about. From setting up your profiles to planning and writing posts every week, I help your social media reflect the people and personality behind your business.</p>
+          <p class="for">For businesses that want to be recognized and remembered.</p>
+        </div>
+        <div class="area">
+          <h3>Websites &amp; messaging</h3>
+          <p>Your website should make it easy to understand what you do and how you can help. I write the words and build simple, professional pages, so small businesses get a clear home online without an expensive, drawn-out project.</p>
+          <p class="for">For businesses launching or refreshing their online presence.</p>
+        </div>
+        <div class="area">
+          <h3>AI &amp; creative workflow consulting</h3>
+          <p>I use AI, automation and research tools in my own work every day. I'll show you practical ways to use them for research and content, so you save time without losing the personal knowledge and voice that make your business yours.</p>
+          <p class="for">For owners who want to use new tools well, not just more of them.</p>
         </div>
       </div>
-
-      <div class="svc" style="margin-top:28px">
-        <h3>Landing pages</h3>
-        <p class="muted">An affordable one-page website for businesses that don't need a big site, just a clear, professional place to send customers. I write the words and build the page.</p>
-        <ul>
-          <li><span>Landing page: design, build and copywriting included</span><span class="price">from $650</span></li>
-          <li><span>Hosting &amp; care plan: hosting, security certificate and small monthly edits. You always own your domain.</span><span class="price">$29 / month</span></li>
-        </ul>
-      </div>
-
-      <div class="extras">
-        <div><span>Email marketing templates</span><span class="price">from $150</span></div>
-        <div><span>Communication strategy &amp; consulting</span><span class="price">from $50 / hour</span></div>
-      </div>
-      <p class="note muted">Prices vary with the scope of each project. Every project starts with a free conversation and a clear quote before any work begins.</p>
     </div>
   </section>
 
-  <section id="process">
+  <section id="packages">
+    <div class="wrap">
+      <div class="eyebrow">Packages</div>
+      <h2>A clear next step, with clear prices.</h2>
+      <p class="muted">Pick the one that fits where you are. Every project starts with a free conversation and a written quote before any work begins.</p>
+
+      <div class="pkgs">
+        <article class="pkg featured">
+          <div class="for">For businesses getting started</div>
+          <h3>Social Media Foundational Build</h3>
+          <div class="cost">$999<small>one time</small></div>
+          <p>A social media presence with direction and consistency from day one, built on a clear understanding of what your brand stands for.</p>
+          <ul>
+            <li>Business and audience discovery</li>
+            <li>Setup or optimization of up to three platforms</li>
+            <li>Brand messaging and content pillars</li>
+            <li>Visual branding recommendations</li>
+            <li>A clear direction for future content</li>
+          </ul>
+        </article>
+        <article class="pkg">
+          <div class="for">For consistent growth</div>
+          <h3>Ongoing Creative Partnership</h3>
+          <div class="cost">from $750<small>/ 4 weeks</small></div>
+          <p>Social media management, content creation and ongoing strategy, handled every week so you can focus on your business.</p>
+        </article>
+        <article class="pkg">
+          <div class="for">For building authority</div>
+          <h3>Content &amp; Thought Leadership</h3>
+          <div class="cost">from $950<small>/ 4 weeks</small></div>
+          <p>Two blog articles, one newsletter and eight LinkedIn posts every four weeks, built around your knowledge and your business.</p>
+        </article>
+        <article class="pkg">
+          <div class="for">For finding direction</div>
+          <h3>90-Day Content Roadmap</h3>
+          <div class="cost">from $750</div>
+          <p>Research, clear recommendations and a content calendar built around your goals, ready for you or me to put into action.</p>
+        </article>
+        <article class="pkg">
+          <div class="for">For establishing a presence</div>
+          <h3>Digital Launch Package</h3>
+          <div class="cost">from $650</div>
+          <p>A professional landing page with messaging, copywriting, design and development included. Optional hosting and care plan for $29 a month. You always own your domain.</p>
+        </article>
+      </div>
+
+      <div class="menu">
+        <h3>Need something specific?</h3>
+        <p class="muted" style="margin:0">Individual projects are available too.</p>
+        <ul>
+          <li><span>Blog article (800–1,200 words)</span><span class="price">from $175</span></li>
+          <li><span>Long-form guide or article</span><span class="price">from $300</span></li>
+          <li><span>Website page copy</span><span class="price">from $150 / page</span></li>
+          <li><span>Website copy package (5 core pages)</span><span class="price">from $750</span></li>
+          <li><span>Email newsletter</span><span class="price">from $150 / issue</span></li>
+          <li><span>Email marketing templates</span><span class="price">from $150</span></li>
+          <li><span>LinkedIn ghostwriting (8 posts)</span><span class="price">from $400 / month</span></li>
+          <li><span>Case study or client story</span><span class="price">from $250</span></li>
+          <li><span>Communication, creative or AI consulting</span><span class="price">from $50 / hour</span></li>
+          <li><span>Landing page hosting &amp; care plan</span><span class="price">$29 / month</span></li>
+        </ul>
+        <p class="note muted">Prices vary with the scope of each project.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="services">
     <div class="wrap">
       <div class="eyebrow">How it works</div>
       <h2>Simple, personal and on your schedule.</h2>
       <div class="steps">
-        <div class="step"><h3>A quick conversation</h3><p>A free 15-minute call to hear about your business, your customers and what you want people to understand.</p></div>
+        <div class="step"><h3>A quick conversation</h3><p>A free 15-minute call to hear about your business, your customers and what you're working toward.</p></div>
         <div class="step"><h3>A clear plan</h3><p>I recommend what will help most and give you a straightforward quote, with no surprises.</p></div>
-        <div class="step"><h3>Writing in your voice</h3><p>I draft, you review, and we refine together until it sounds like you at your best.</p></div>
-        <div class="step"><h3>Publish and grow</h3><p>Your content goes live, and for ongoing work I keep it consistent month after month.</p></div>
+        <div class="step"><h3>Work in your voice</h3><p>I draft, you review, and we refine together until it sounds like you at your best.</p></div>
+        <div class="step"><h3>Launch and grow</h3><p>Your work goes live, and for ongoing projects I keep it consistent month after month.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="eyebrow">Ideas put into action</div>
+      <h2>What I've built.</h2>
+      <p class="muted">Client work, professional experience and independent creative ventures. Each one taught me something I bring to the next.</p>
+
+      <div class="work-group">
+        <h3>Client work</h3>
+        <p>I build and run the social media for a Northeast Florida move management company that helps families and older adults through every step of a move. That includes brand messaging, a weekly content plan and writing for two audiences: older adults and their families, and busy professionals and young families.</p>
+        <div class="work-grid">
+          <article class="work">
+            <div class="tag">Social media · Brand messaging</div>
+            <h3>Feeling at home</h3>
+            <p class="muted">Showing what a finished, fully settled home looks like, and why that matters to someone starting a new chapter.</p>
+            <blockquote>"Moving into a new home is one thing. Feeling at home is another."</blockquote>
+          </article>
+          <article class="work">
+            <div class="tag">Social media · Explaining the service</div>
+            <h3>What a move manager does</h3>
+            <p class="muted">Helping people understand a service most have never used, and how it differs from a moving company.</p>
+            <blockquote>"Most people know what a moving company does. But what exactly does a move manager do?"</blockquote>
+          </article>
+          <article class="work">
+            <div class="tag">LinkedIn branding · Design</div>
+            <h3>Lake Area Promo</h3>
+            <p class="muted">A Northeast Florida promotional products company. I redesigned the LinkedIn banners for the company page and the owner's personal profile, giving both a clean, consistent look.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="work-group">
+        <h3>Professional experience</h3>
+        <div class="work-grid three">
+          <article class="work">
+            <div class="tag">Content writing · SEO</div>
+            <h3>Content across industries</h3>
+            <p class="muted">Researching, planning and writing search-focused content for businesses in many different fields, and turning complex subjects into something people understand and use.</p>
+          </article>
+          <article class="work">
+            <div class="tag">AI · Process improvement</div>
+            <h3>AI-assisted content workflows</h3>
+            <p class="muted">Using AI, automation and research tools to plan, research and produce content faster, while keeping people in charge of the final word.</p>
+          </article>
+          <article class="work">
+            <div class="tag">Communication</div>
+            <h3>University communications</h3>
+            <p class="muted">Where it started: writing as a communication specialist for the Office of Communication Studies at IUPUI.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="work-group">
+        <h3>Independent creative ventures</h3>
+        <p>Building my own brands, growing digital communities and putting the strategies I develop for businesses into practice through my own creative projects.</p>
+        <div class="stat">
+          <div class="num">35,000+</div>
+          <div><strong>Combined followers across my platforms</strong><br><span class="muted">Gaming, sports, entertainment and community-driven content.</span></div>
+        </div>
+        <div class="work-grid three">
+          <article class="work">
+            <div class="tag">Audience development</div>
+            <h3>Digital content &amp; community building</h3>
+            <p class="muted">Building and growing audiences across gaming and sports platforms through original content, brand development and community engagement.</p>
+          </article>
+          <article class="work">
+            <div class="tag">Live content &amp; multimedia</div>
+            <h3>Live hosting &amp; digital entertainment</h3>
+            <p class="muted">Researching, producing and hosting interactive live content that combines education, entertainment, storytelling and real-time audience engagement.</p>
+          </article>
+          <article class="work">
+            <div class="tag">Entrepreneurship &amp; innovation</div>
+            <h3>Strategic Creative Initiatives</h3>
+            <p class="muted">Building a creative business from the ground up, applying my experience in communication, marketing, technology and business development.</p>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -245,44 +421,21 @@
       <img src="assets/brett-whitaker.jpg" width="640" height="783" alt="Portrait of Brett Whitaker" loading="lazy">
       <div>
         <div class="eyebrow">About</div>
-        <h2>Hi, I'm Brett.</h2>
-        <p>I've been writing for as long as I can remember. I started writing professionally in college as a communication specialist for the Office of Communication Studies at Indiana University Indianapolis (IUPUI), where encouragement from my professors turned a lifelong habit into a career.</p>
-        <p>I grew up in Indianapolis and moved to Northeast Florida after college to build a life with my family. It's where my career began, and where Strategic Creative Initiatives calls home.</p>
-        <p>Writing is how I find the exact words for what I mean, and for the feeling I want someone else to have. Good writing can paint a picture and give a reader the same feeling as a great lived experience. Today I help businesses do that for their own customers: I act as their voice, helping them say exactly what they mean.</p>
-        <p>My favorite thing to write? Sports. It brings together everything I love: storytelling, competition and a good statistical deep dive.</p>
+        <h2>Hey, I'm Brett.</h2>
+        <p>I've always liked learning new things, connecting ideas and sharing what I've learned with other people. That turned into a career in communication, content and helping businesses grow.</p>
+        <p>I grew up in Indianapolis and earned my Bachelor of Arts in Communication Studies, with a minor in Business, from Indiana University at IUPUI in Indianapolis. I started writing professionally there, and encouragement from my professors turned a lifelong habit into a career. After college I moved to Northeast Florida to build a life with my family, and it's where Strategic Creative Initiatives calls home.</p>
+        <p>Since then I've researched and written content for businesses across many industries, and I've learned how to take a complicated subject and make it something people can understand and relate to. My favorite thing to write is still sports: storytelling, competition and a good statistical deep dive.</p>
+        <p>Outside of my professional work, I'm an independent digital creator with a combined following of more than 35,000 across gaming and sports platforms. Building my own brands and communities lets me test content strategies firsthand, see how audiences really behave and keep up as the digital landscape changes. I bring all of that into my client work.</p>
+        <p>I started SCI to bring all of that together. I like working with people who care about what they do and helping them share it. The best work comes from asking good questions, staying curious and getting to know the people behind the business.</p>
+        <ul class="creds" aria-label="Background">
+          <li>B.A. Communication Studies, Indiana University</li>
+          <li>Minor in Business</li>
+          <li>AI utilization certificate</li>
+          <li>Content strategy &amp; SEO</li>
+          <li>Social media</li>
+          <li>35,000+ followers built</li>
+        </ul>
         <blockquote>Clarify your message. Strengthen your story. Grow your impact.</blockquote>
-      </div>
-    </div>
-  </section>
-
-  <section id="work">
-    <div class="wrap">
-      <div class="eyebrow">Selected writing</div>
-      <h2>Writing that helps people feel at home.</h2>
-      <p class="muted">I write the social media for a Northeast Florida move management company that helps families and older adults through every step of a move: packing, unpacking, home setup and move coordination. A few themes from that work:</p>
-      <div class="work-grid">
-        <article class="work">
-          <div class="tag">Social media · Move management</div>
-          <h3>Feeling at home</h3>
-          <p class="muted">Showing what a finished, fully settled home looks like, and why that matters to people starting a new chapter.</p>
-          <blockquote>"Moving into a new home is one thing. Feeling at home is another."</blockquote>
-        </article>
-        <article class="work">
-          <div class="tag">Social media · Move management</div>
-          <h3>Explaining the service</h3>
-          <p class="muted">Helping people understand what a move manager does, and how it differs from a moving company.</p>
-          <blockquote>"Most people know what a moving company does. But what exactly does a move manager do?"</blockquote>
-        </article>
-        <article class="work">
-          <div class="tag">Social media · Move management</div>
-          <h3>Helpful, practical tips</h3>
-          <p class="muted">Useful advice for people who just moved in, like where to start unpacking, that builds trust before anyone needs the service.</p>
-        </article>
-        <article class="work">
-          <div class="tag">Social media · Move management</div>
-          <h3>Community events</h3>
-          <p class="muted">Event recaps that thank partners and show the team's warmth, from expos to new-community open houses.</p>
-        </article>
       </div>
     </div>
   </section>
@@ -291,8 +444,8 @@
     <div class="wrap">
       <div class="box">
         <div class="eyebrow">Let's talk</div>
-        <h2>Have a story worth telling?</h2>
-        <p class="muted">Tell me a little about your business and what you'd like people to understand. I'll reply personally.</p>
+        <h2>What are you building next?</h2>
+        <p class="muted">I'd love to hear about it. Tell me a little about your business and where you want to go, and I'll reply personally.</p>
         <p style="margin-top:26px"><a class="btn btn-primary" href="mailto:brett@strategiccreativeinitiatives.com?subject=Let%27s%20talk%20about%20my%20business">brett@strategiccreativeinitiatives.com</a></p>
         <p style="margin-top:4px">or call <a href="tel:+13179319830">317-931-9830</a></p>
         <p class="muted" style="margin-top:18px;font-size:.95rem">Based in Northeast Florida. Working with businesses across Florida, Indianapolis and beyond.</p>
